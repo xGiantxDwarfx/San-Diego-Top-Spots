@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>San Diego Top Spots</title>
+
+  <!-- jQuery -->
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: "Segoe UI", Arial, sans-serif;
+      background: linear-gradient(180deg, #0f2027, #203a43, #2c5364);
+      color: #eaeaea;
+    }
+
+    /* HEADER SECTION */
+    .header {
+      display: flex;
+      align-items: center;
+      gap: 30px;
+      padding: 30px;
+      background-color: rgba(0, 0, 0, 0.35);
+    }
+
+    .header img {
+      width: 260px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+      box-shadow: 0 6px 20px rgba(0,0,0,0.6);
+    }
+
+    .header h1 {
+      font-size: 42px;
+      margin: 0;
+      color: #ffffff;
+      letter-spacing: 1px;
+    }
+
+    .header p {
+      margin-top: 10px;
+      color: #cfd8dc;
+      max-width: 500px;
+      font-size: 16px;
+    }
+
+    /* CONTENT */
+    .container {
+      padding: 30px;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      background-color: #1b1f23;
+      border-radius: 10px;
+      overflow: hidden;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.6);
+    }
+
+    th {
+      background-color: #102027;
+      color: #ffffff;
+      padding: 14px;
+      text-align: left;
+      font-weight: 600;
+    }
+
+    td {
+      padding: 14px;
+      border-bottom: 1px solid #2e3b42;
+      vertical-align: top;
+      color: #e0e0e0;
+    }
+
+    tr:hover {
+      background-color: #263238;
+    }
+
+  a.button {
+  display: inline-block;
+  min-width: 160px;
+  padding: 10px 14px;
+  background-color: #1e3a5f;   /* brighter navy blue */
+  color: #ffffff;
+  border-radius: 6px;
+  text-decoration: none;
+  font-weight: 500;
+  text-align: center;
+  white-space: nowrap;
+}
+
+a.button:hover {
+  background-color: #274c77;   /* brighter on hover */
+}
+
+    td:last-child {
+      text-align: center;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 768px) {
+      .header {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .header img {
+        width: 100%;
+        height: 200px;
+      }
+
+      table, thead, tbody, th, td, tr {
+        display: block;
+      }
+
+      th {
+        display: none;
+      }
+
+      tr {
+        margin-bottom: 20px;
+        border-bottom: 2px solid #2e3b42;
+      }
+
+      td:last-child {
+        text-align: left;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- HEADER -->
+  <div class="header">
+    <img src="images/bar-night.jpg" alt="San Diego nightlife">
+    <div>
+      <h1>San Diego Top Spots</h1>
+      <p>
+        Look for and explore some of the most recommended places to visit
+        while in San Diego!
+      </p>
+    </div>
+  </div>
+
+  <!-- TABLE -->
+  <div class="container">
+    <table>
+      <thead>
+        <tr>
+          <th>Name</th>
+          <th>Description</th>
+          <th>Link</th>
+        </tr>
+      </thead>
+      <tbody id="spots">
+        <!-- Injected by main.js -->
+      </tbody>
+    </table>
+  </div>
+
+  <!-- SCRIPT -->
+  <script src="main.js"></script>
+</body>
+</html>
